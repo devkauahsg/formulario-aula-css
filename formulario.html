@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet" /> 
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&display=swap" rel="stylesheet" /> 
+
+  <link rel="stylesheet" href="styles/style.css">
+
+  <title>Formulário Simples</title>
+</head>
+<body>
+  <h1>Kauã Henrique & Kauan Bruce</h1>
+  <h2>< Formulário dos Kauan's /> </h2>
+
+  <button id="btn-dark-mode-toggle" class="btn-dark-mode"></button>
+
+  <form>
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+    <label for="senha">Senha:</label>
+    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+
+    <button onclick="retornar_dados()" class="enviar" type="button">Enviar</button>
+  </form>
+
+  <div class="dados" id="dados_usuario"></div>
+
+  <script src="js/script.js"></script>
+  <script src="js/dados_usuario.js"></script>
+</body>
+</html>
