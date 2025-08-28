@@ -1,0 +1,158 @@
+/* Define o estilo geral */
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* Variavéis das cores */
+:root{
+  --bg-gradient: linear-gradient(to right, #2c174a 0%, #5f3281 100%);
+  --bg-form: rgba(0,0,0,0.1);
+  --primary-color: #fff;
+  --text-form: #fff;
+  --text-secondary: #2c174a;
+  --placeholder-color: #ece7e79c;
+  --bg-button: #5f3281;
+  --text-button: #fff;
+}
+
+[data-theme="light"]{
+  --bg-gradient: #fff;
+  --bg-form: #2c174a;
+  --primary-color: #2c174a;
+  --text-form: #fff;
+  --bg-button: #fff;
+  --text-button: #5f3281;
+}
+
+/* Define estilo do body */
+body {
+  font-family: Arial, sans-serif;
+  background-image: var(--bg-gradient);
+  padding: 20px;
+}
+
+/* Centraliza o título */
+h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-top: 1.5rem;
+  font-family: "Orbitron", sans-serif;
+}
+
+h2{
+  text-align: center;
+  color: var(--primary-color);
+  font-family: "Nunito", sans-serif;
+}
+
+/* Estiliza o formulário */
+form {
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  transform: translate(-50% - 50%);
+  max-width: 300px;
+  margin: 0 auto;
+  background: var(--bg-form);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid #5f328181;
+  transition: all 0.7s ease;
+}
+
+form:hover{
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);    
+  transform: scale(1.03);
+}
+
+/* Estilo para os textos */
+label {
+  display: flex;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif;
+  color: var(--text-form);
+}
+
+input {
+  width: 100%;
+  background: rgba(0,0,0,0.1);
+  border: 2px solid #ffffff57; 
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  color: var(--text-form);
+  font-family: "Nunito", sans-serif;
+  outline: none;
+  font-weight: bold;
+  transition: all 0.6s ease;
+}
+
+input:hover{
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+}
+
+input::placeholder{
+  color: var(--placeholder-color);
+  font-family: "Nunito", sans-serif;
+}
+
+/* Botão */
+button.enviar {
+  width: 100%;
+  font-family: "Orbitron", sans-serif;
+  padding: 10px;
+  background-color: var(--bg-button);
+  border: none;
+  border-radius: 5px;
+  color: var(--text-button);
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.6s ease;
+}
+
+button.enviar:hover{
+  background-color: var(--text-button);
+  color: var(--bg-button);
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);  
+  transform: scale(1.06);
+}
+
+button.btn-dark-mode{
+  position: absolute;
+  top: 8%;
+  left: 93%;
+  background: var(--bg-button);
+  color: var(--text-button);
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.8s;
+}
+
+button.btn-dark-mode:hover{
+  background-color: var(--text-button);
+  color: var(--bg-button);
+  transform: translateY(-6px);
+}
+
+svg{
+  color: var(--white);
+  width: 24px;
+  height: 24px;
+}
+
+.dados{
+  position: absolute;
+  top: 85%;
+  width: 95%;
+  color: var(--primary-color);
+}
+
+.dados h3{
+  text-align: center;
+}
